@@ -12,6 +12,8 @@ Le projet est constitué de trois parties :
 Partie récolte de données et affichage avec une Arduino Uno qui utilise : un écran LCD, un capteur de température, une LED et une photorésistance. Le LCD affiche le nombre de personne dans la maison + la température. L'intensité de la LED change ne fonction de la luminosité ambiante. Les données sont envoyés à l'ESP8266 via SPI.
 Partie sécurité avec un ESP8266 qui utilise : un servomoteur qui ouvre la porte de la maison, un capteur RFID pour les cartes d'entrées, un bouton qui ouvre la porte de l'intérieur et un buzzer comme alarme. Les données sont envoyés au broker MQTT par wifi.
 Partie server avec une Raspberry pi 3 qui utilise un broker MQTT et ifttt
+
+
 -------------------English Part-------------------
 
 Hello, I just want to help for guys like me who hardly found answers on the internet. I'm sorry for my English in advance. The project is in three parts:
